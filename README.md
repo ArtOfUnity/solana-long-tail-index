@@ -10,6 +10,18 @@
 Built for the CoinGecko x Superteam *Long Tail* hackathon (Analytics, Data & Media track). Everything in this repo was written from 1 December 2026.
 
 
+## Screenshots
+
+The live site on 11 December 2026.
+
+![Today's reading: index, 7-day change, depth-weighted index and SOL's 30-day move](docs/screenshots/1-today.png)
+
+![A year of history, with the March low of 14 highlighted](docs/screenshots/2-history.png)
+
+![Sector rotation: median 30-day return vs SOL and share of long-tail market cap](docs/screenshots/3-sectors.png)
+
+![Winners on thin liquidity: tokens that beat SOL with under $250k of Solana DEX liquidity](docs/screenshots/4-thin-liquidity.png)
+
 ## Why
 
 "Altseason" gets called on vibes. Traders, writers and funds on Solana keep asking the same question: are Solana tokens outperforming SOL broadly, or are a few names doing all the work? This answers it with one number, a year of history, and the two follow-up questions that matter:
