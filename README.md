@@ -5,7 +5,7 @@
 **Is it long-tail season or SOL season?** A daily index of how many of the top 100 Solana tokens beat SOL over the last 30 days, which sectors are rotating in and out, and whether the winners have real onchain liquidity behind them.
 
 **Live site:** https://artofunity.github.io/solana-long-tail-index/
-**Demo video:** LINK-TO-VIDEO
+**Demo video:** https://youtu.be/2Obp8ZZOMmU
 
 Built for the CoinGecko x Superteam *Long Tail* hackathon (Analytics, Data & Media track). Everything in this repo was written from 1 December 2026.
 
