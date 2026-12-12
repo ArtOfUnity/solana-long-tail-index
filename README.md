@@ -4,7 +4,7 @@
 
 **Is it long-tail season or SOL season?** A daily index of how many of the top 100 Solana tokens beat SOL over the last 30 days, which sectors are rotating in and out, and whether the winners have real onchain liquidity behind them.
 
-**Live site:** https://elky-ai.github.io/solana-long-tail-index/
+**Live site:** https://artofunity.github.io/solana-long-tail-index/
 **Demo video:** LINK-TO-VIDEO
 
 Built for the CoinGecko x Superteam *Long Tail* hackathon (Analytics, Data & Media track). Everything in this repo was written from 1 December 2026.
@@ -53,7 +53,7 @@ The key never reaches the browser. A GitHub Action calls the API with the key fr
 Needs Node.js 20 or newer. No dependencies to install.
 
 ```bash
-git clone https://github.com/ElkY-AI/solana-long-tail-index
+git clone https://github.com/ArtOfUnity/solana-long-tail-index
 cd solana-long-tail-index
 cp .env.example .env          # then put your CoinGecko key in .env
 npm run build                 # fetches data, writes site/data/latest.json (about 2 minutes on a paid key)
